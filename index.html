@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Bellaca</title>
+</head>
+<body>
+    <main>
+        
+        <div class="calculadora" role="application" aria-label="Calculadora">
+            <div class="teclado" role="group" aria-label="Teclado de la calculadora">
+                <div class="fila">
+                    <button type="button" class="btn control" data-action="clear" aria-label="Limpiar">C</button>
+                    <button type="button" class="btn control" data-action="posneg" aria-label="Cambiar signo">±</button>
+                    <button type="button" class="btn control" data-action="percent" aria-label="Porcentaje">%</button>
+                    <button type="button" class="btn operador" data-action="operator" data-value="/" aria-label="Dividir">÷</button>
+                </div>
+
+                <div class="fila">
+                    <button type="button" class="btn numero" data-action="digit" data-value="7" aria-label="Siete">7</button>
+                    <button type="button" class="btn numero" data-action="digit" data-value="8" aria-label="Ocho">8</button>
+                    <button type="button" class="btn numero" data-action="digit" data-value="9" aria-label="Nueve">9</button>
+                    <button type="button" class="btn operador" data-action="operator" data-value="*" aria-label="Multiplicar">×</button>
+                </div>
+
+                <div class="fila">
+                    <button type="button" class="btn numero" data-action="digit" data-value="4" aria-label="Cuatro">4</button>
+                    <button type="button" class="btn numero" data-action="digit" data-value="5" aria-label="Cinco">5</button>
+                    <button type="button" class="btn numero" data-action="digit" data-value="6" aria-label="Seis">6</button>
+                    <button type="button" class="btn operador" data-action="operator" data-value="-" aria-label="Restar">−</button>
+                </div>
+
+                <div class="fila">
+                    <button type="button" class="btn numero" data-action="digit" data-value="1" aria-label="Uno">1</button>
+                    <button type="button" class="btn numero" data-action="digit" data-value="2" aria-label="Dos">2</button>
+                    <button type="button" class="btn numero" data-action="digit" data-value="3" aria-label="Tres">3</button>
+                    <button type="button" class="btn operador" data-action="operator" data-value="+" aria-label="Sumar">+</button>
+                </div>
+
+                <div class="fila">
+                    <button type="button" class="btn numero wide" data-action="digit" data-value="0" aria-label="Cero">0</button>
+                    <button type="button" class="btn control" data-action="decimal" aria-label="Decimal">.</button>
+                    <button type="button" class="btn igual" data-action="calculate" aria-label="Igual">=</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+    
+</body>
+</html>
